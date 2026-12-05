@@ -87,6 +87,20 @@ Note that, for SSAN, you first need to edit the add_dependencies.py and add_path
 
 We would like to express our deep gratitude to the authors of all SHDA approaches utilized in this paper for open-sourcing their codes, which greatly promotes the advancement of the SHDA field. In addition, if you have any licensing issues, please feel free to contact yaoyuan(dot)hitsz(at)gmail(dot)com.
 
+## Citation
+
+If you find our work helpful in your research, please consider citing our paper:
+
+```bibtex
+@article{yao2025noise,
+  title   = {Noise May Contain Transferable Knowledge: Understanding Semi-supervised Heterogeneous Domain Adaptation from an Empirical Perspective},
+  author  = {Yao, Yuan and Zhang, Xiaopu and Zhang, Yu and Jin, Jian and Yang, Qiang},
+  journal = {arXiv preprint arXiv:2502.13573},
+  year    = {2025}
+}
+```
+
+
 # Contact
 
 If you have any issues with our codes, please feel free to contact **Yuan Yao** (yaoyuan.hitsz@gmail.com) or describe them in Issues.
